@@ -1,0 +1,9 @@
+# /Ali gouri dental clinic/
+
+Canonical Origin: https://haseeb-demo.github.io/ali-gouri-dental-clinic
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/ali-gouri-dental-clinic/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/ali-gouri-dental-clinic/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/ali-gouri-dental-clinic/robots.txt): Crawler rules and permissions.
